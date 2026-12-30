@@ -11,7 +11,7 @@ export const handler = async (event, context) => {
             release: "1.0",
             lambdaVersion: context.functionVersion,
             status: "Stable",
-            message: "Welcome to Version 1",
+            message: "Welcome to Version 2",
             timestamp: new Date().toISOString()
         })
     };
