@@ -1,5 +1,5 @@
 export const handler = async (event, context) => {
-    console.log("Application Release 1.0 executed");
+    console.log("Application Release 2.0 executed");
 
     return {
         statusCode: 200,
@@ -8,10 +8,10 @@ export const handler = async (event, context) => {
         },
         body: JSON.stringify({
             application: "Serverless Release Dashboard",
-            release: "1.0",
+            release: "2.0",
             lambdaVersion: context.functionVersion,
-            status: "Stable",
-            message: "Welcome to Version 2",
+            status: "New Release",
+            message: "Welcome to Version 2 - New Features!",
             timestamp: new Date().toISOString()
         })
     };
